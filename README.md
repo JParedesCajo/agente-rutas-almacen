@@ -361,14 +361,16 @@ de entrenamiento.
 - Un único agente recolector.
 - Sin interacción con dispositivos físicos.
 
-## Despliegue
+## Demostración en línea
 
-La aplicación está preparada para su publicación
-en Streamlit Community Cloud.
+Warehouse AI se encuentra desplegado en Streamlit Community Cloud.
 
-Archivo principal: `app.py`
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](URL_DE_TU_APP)
 
-El enlace público será incorporado después del despliegue.
+La aplicación permite ejecutar el sistema de inteligencia
+artificial directamente desde un navegador, sin necesidad
+de instalar Python ni dependencias adicionales.
+
 
 ## Mejoras futuras
 
