@@ -365,7 +365,7 @@ de entrenamiento.
 
 Warehouse AI se encuentra desplegado en Streamlit Community Cloud.
 
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](URL_DE_TU_APP)
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://warehouse-ai-upao.streamlit.app/)
 
 La aplicación permite ejecutar el sistema de inteligencia
 artificial directamente desde un navegador, sin necesidad
