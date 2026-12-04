@@ -1,0 +1,27 @@
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE
+.vscode/
+.idea/
+
+# Archivos temporales
+*.zip
+*.log
+.pytest_cache/
+
+# Credenciales
+.env
+.streamlit/secrets.toml
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
